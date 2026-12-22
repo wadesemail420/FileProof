@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fileproof-toolkit"
+version = "0.1.0"
+description = "Dependency-free SHA-256 file inventory and comparison"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+
+[project.scripts]
+fileproof = "fileproof:main"
+
+[tool.setuptools]
+py-modules = ["fileproof"]
